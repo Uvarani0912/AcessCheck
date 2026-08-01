@@ -1,0 +1,23 @@
+# Build directories
+build/
+build-vs-2026/
+**/build/
+**/build-vs-2026/
+
+# Visual Studio / CMake artifacts
+*.vcxproj.user
+*.sln.docstates
+*.suo
+*.user
+*.cache
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+
+# Compiled binaries and libraries
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.log
